@@ -5,6 +5,7 @@ body{font:17px/1.45 G,-apple-system,sans-serif;color:#fff;background:linear-grad
 main{min-height:100svh;max-width:440px;margin:auto;padding:max(28px,env(safe-area-inset-top)) 20px max(24px,env(safe-area-inset-bottom));display:flex;flex-direction:column;text-align:center}
 .logo{width:150px;height:auto;margin:0 auto}.mid{margin:auto 0;padding:28px 0}.mid img{width:150px;height:150px;filter:drop-shadow(0 16px 18px #0a387340)}
 h1{font:800 38px/1.08 B,sans-serif;letter-spacing:-.02em;margin-top:20px;text-wrap:balance;overflow-wrap:anywhere}p{margin-top:10px;font-size:18px}
+.mid .photo{width:100%;height:auto;border-radius:26px;filter:none;box-shadow:0 14px 26px #0a387338}
 a{display:block;border-radius:30px;padding:17px;font-weight:700;text-decoration:none;margin-top:12px}
 .go{background:#2866d2;color:#fff;box-shadow:0 8px 18px #0a387330}.get{background:#fff;color:#15161a;box-shadow:0 6px 16px #0a387322}
 a:focus-visible{outline:3px solid #15161a;outline-offset:3px}
